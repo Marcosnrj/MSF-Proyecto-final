@@ -1,0 +1,38 @@
+# This CITATION.cff file was generated with cffinit.
+# Visit https://bit.ly/cffinit to generate yours today!
+
+cff-version: 1.2.0
+title: MSF Proyecto final
+message: >-
+  If you use this software, please cite it using the
+  metadata from this file.
+type: software
+authors:
+  - given-names: 'Jesus Geovanny '
+    family-names: Bautista Paz
+    email: l23212181@tectijuana.edu.mx
+    affiliation: TecNM / IT Tijuana
+  - given-names: Martin Alonso
+    family-names: Gonzalez Holguin
+    email: l23212198@tectijuana.edu.mx
+    affiliation: TecNM / IT Tijuana
+  - given-names: Marcos Alcemo
+    family-names: Naranjo Rivera
+    email: l23212218@tectijuana.edu.mx
+    affiliation: TecNM / IT Tijuana
+repository-code: 'https://github.com/Marcosnrj/MSF-Proyecto-final'
+keywords:
+  - sistema auditivo
+  - oído medio
+  - otitis media crónica
+  - analogía electroacústica
+  - circuito RLC
+  - función de transferencia
+  - estabilidad
+  - controlador PID
+  - MATLAB
+  - Simulink
+  - Python
+license: BSD-2-Clause
+version: '1.0'
+date-released: '2026-11-27'
