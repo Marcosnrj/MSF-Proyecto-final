@@ -1,3 +1,5 @@
+[![Open in MATLAB Online](https://www.mathworks.com/images/responsive/global/open-in-matlab-online.svg)](https://matlab.mathworks.com/open/github/v1?repo=Marcosnrj/MSF-Proyecto-final)
+
 # Proyecto final — Modelado y control del sistema nervioso y sensorial aplicado al sistema auditivo
 
 Repositorio académico del proyecto final de la asignatura **Modelado de Sistemas Fisiológicos**, del programa de **Ingeniería Biomédica** del Tecnológico Nacional de México, Instituto Tecnológico de Tijuana. El proyecto desarrolla un modelo electroacústico simplificado del oído externo y medio para comparar la transmisión hacia la entrada coclear en dos escenarios: un oído sano (**control**) y un escenario de **otitis media crónica (caso)**. A partir de un circuito RLC de tercer orden se obtiene la función de transferencia, se analiza su estabilidad y se evalúa un controlador PID que busca que la salida del caso siga la respuesta del control.
